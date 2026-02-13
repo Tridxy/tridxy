@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tridxy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Space Background -->
+    <div class="space-bg"></div>
+    <canvas id="stars-canvas"></canvas>
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">ツTridxyツ</div>
+        <ul class="nav-links">
+            <li><a href="#home" data-section="home"><i class="fas fa-home"></i> Accueil</a></li>
+            <li><a href="#discord" data-section="discord"><i class="fab fa-discord"></i> Discord</a></li>
+            <li><a href="#ai" data-section="ai"><i class="fas fa-robot"></i> Tridxy AI</a></li>
+            <li><a href="#about" data-section="about"><i class="fas fa-user"></i> À Propos</a></li>
+            <li><a href="#contact" data-section="contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#home" data-section="home"><i class="fas fa-home"></i> Accueil</a>
+        <a href="#discord" data-section="discord"><i class="fab fa-discord"></i> Discord Live</a>
+        <a href="#ai" data-section="ai"><i class="fas fa-robot"></i> Tridxy AI</a>
+        <a href="#about" data-section="about"><i class="fas fa-user"></i> À Propos</a>
+        <a href="#contact" data-section="contact"><i class="fas fa-envelope"></i> Contact</a>
+    </div>
+
+    <!-- Status Indicator -->
+    <div class="status-indicator" id="status-indicator">
+        <div class="status-dot" id="status-dot"></div>
+        <span class="status-text" id="status-text">Chargement...</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>ツTridxyツ</h1>
+            <p class="subtitle">Manager de Réseau & Expert en Communautés Discord</p>
+            <p class="description">
+                Bienvenue dans mon espace personnel. Je suis Manager de Réseau & Expert en Communautés Discord !
+            </p>
+            <a href="#discord" class="cta-button">Découvrir Mon Univers</a>
+        </div>
+    </section>
+
+    <!-- Discord Live Section -->
+    <section id="discord" class="fade-in">
+        <h2 class="section-title"><i class="fab fa-discord"></i> Discord</h2>
+        <div class="discord-container">
+            <div class="discord-card" id="discord-card">
+                <div class="discord-banner" id="discord-banner">
+                    <div class="discord-avatar-container">
+                        <img src="" alt="Avatar" class="discord-avatar" id="discord-avatar">
+                        <div class="discord-status-badge" id="discord-status-badge">
+                            <div class="status-dot-large" id="status-dot-large"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="discord-info">
+                    <div class="discord-header">
+                        <h3 class="discord-username" id="discord-username">Tridxy</h3>
+                        <span class="discord-discriminator" id="discord-discriminator">#0000</span>
+                    </div>
+                    <div class="discord-badges" id="discord-badges">
+                        <!-- Badges will be added here -->
+                    </div>
+                    <div class="discord-about">
+                        <h4>À PROPOS DE MOI</h4>
+                        <p id="discord-bio">
+                            <span class="loading-dots">
+                                <span>.</span><span>.</span><span>.</span>
+                            </span>
+                            Chargement de la bio
+                        </p>
+                    </div>
+                    <div class="discord-divider"></div>
+                    <div class="discord-status-section">
+                        <h4>STATUT</h4>
+                        <div class="discord-current-status" id="discord-current-status">
+                            <div class="status-icon">
+                                <div class="status-dot-large" id="status-dot-card"></div>
+                            </div>
+                            <span id="status-text-card">En ligne</span>
+                        </div>
+                    </div>
+                    <div class="discord-divider"></div>
+                    <div class="discord-activities" id="discord-activities">
+                        <h4>ACTIVITÉS</h4>
+                        <div class="activities-list" id="activities-list">
+                            <div class="activity-placeholder">
+                                <span class="loading-dots">
+                                    <span>.</span><span>.</span><span>.</span>
+                                </span>
+                                Chargement des activités...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Messages -->
+            <div class="quick-messages">
+                <h3><i class="fas fa-bolt"></i> Messages Rapides</h3>
+                <div class="message-buttons">
+                    <button class="message-btn" data-message="Salut ! Comment ça va ?">
+                        <i class="fas fa-hand-wave"></i> Salut
+                    </button>
+                    <button class="message-btn" data-message="J'ai vu ton portfolio, c'est incroyable !">
+                        <i class="fas fa-star"></i> Portfolio
+                    </button>
+                    <button class="message-btn" data-message="On pourrait collaborer sur un projet ?">
+                        <i class="fas fa-handshake"></i> Collaboration
+                    </button>
+                    <button class="message-btn" data-message="Tu es disponible pour un appel rapide ?">
+                        <i class="fas fa-phone"></i> Appel
+                    </button>
+                    <button class="message-btn" data-message="Impressionnant ! J'aimerais en savoir plus.">
+                        <i class="fas fa-fire"></i> Impressionné
+                    </button>
+                    <button class="message-btn" data-message="Peux-tu me contacter par email ?">
+                        <i class="fas fa-envelope"></i> Email
+                    </button>
+                </div>
+                <div class="custom-message">
+                    <input type="text" id="custom-message-input" placeholder="Ou écris ton propre message...">
+                    <button id="send-custom-message"><i class="fas fa-paper-plane"></i></button>
+                </div>
+                <div class="message-notification" id="message-notification"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tridxy AI Section -->
+    <section id="ai" class="fade-in">
+        <h2 class="section-title"><i class="fas fa-robot"></i> Tridxy AI - Intelligence Artificielle</h2>
+        <div class="ai-container">
+            <div class="ai-info-banner">
+                <div class="ai-info-content">
+                    <i class="fas fa-brain"></i>
+                    <div>
+                        <h3>Assistant Tridxy AI</h3>
+                        <p>Je peux répondre à n'importe quelle question : mathématiques, sciences, histoire, programmation, culture générale, et bien plus encore !</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ai-chat-box">
+                <div class="ai-header">
+                    <div class="ai-status">
+                        <div class="ai-status-dot"></div>
+                        <span>Intelligence Artificielle Active • Langage Naturel</span>
+                    </div>
+                    <button class="ai-clear-btn" id="ai-clear-btn">
+                        <i class="fas fa-trash"></i> Effacer
+                    </button>
+                </div>
+                <div class="ai-messages" id="ai-messages">
+                    <div class="ai-message ai-message-bot">
+                        <div class="ai-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="ai-message-content">
+                            <div class="ai-message-header">
+                                <span class="ai-name">Tridxy AI</span>
+                                <span class="ai-time">Maintenant</span>
+                            </div>
+                            <div class="ai-message-text">
+                                👋 Bonjour ! Je suis <strong>Tridxy AI</strong>, votre assistant intelligent.
+                                <br><br>
+                                Je peux répondre à <strong>toutes vos questions</strong> sur :
+                                <br>• 💻 Programmation & Technologie
+                                <br>• 🧮 Mathématiques & Sciences
+                                <br>• 📚 Histoire & Culture
+                                <br>• 🎨 Art & Design
+                                <br>• 🌍 Géographie & Actualités
+                                <br>• 🎮 Jeux vidéo & Divertissement
+                                <br>• ✨ Et bien plus encore !
+                                <br><br>
+                                Posez-moi n'importe quelle question, je suis là pour vous aider ! 🚀
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-input-container">
+                    <input type="text" id="ai-input" placeholder="Posez-moi n'importe quelle question...">
+                    <button id="ai-send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="ai-suggestions">
+                    <button class="ai-suggestion-btn" data-question="Explique-moi comment fonctionne l'intelligence artificielle">
+                        🤖 IA
+                    </button>
+                    <button class="ai-suggestion-btn" data-question="Quelle est la formule de la relativité d'Einstein ?">
+                        🧮 Physique
+                    </button>
+                    <button class="ai-suggestion-btn" data-question="Comment créer une API REST en JavaScript ?">
+                        💻 Code
+                    </button>
+                    <button class="ai-suggestion-btn" data-question="Raconte-moi l'histoire de la conquête spatiale">
+                        🚀 Histoire
+                    </button>
+                    <button class="ai-suggestion-btn" data-question="Quels sont les meilleurs frameworks web en 2024 ?">
+                        🌐 Web
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="fade-in">
+        <h2 class="section-title">À Propos de Moi</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <div class="about-image-inner">🚀</div>
+            </div>
+            <div class="about-text">
+                <h3>Qui suis-je ?</h3>
+                <p>
+                    Je suis Tridxy, un passionné de technologie et de création digitale. Mon parcours m'a mené à travers différents univers, de la programmation au design, en passant par l'innovation et la créativité.
+                </p>
+                <p>
+                    Ma mission est de créer des expériences uniques et mémorables, de repousser les limites du possible et d'explorer de nouveaux horizons dans le monde digital.
+                </p>
+                <p>
+                    Chaque projet est une nouvelle aventure spatiale, une opportunité d'apprendre et de grandir dans cet univers infini de possibilités.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="fade-in">
+        <h2 class="section-title">Contactez-Moi</h2>
+        <div class="contact-content">
+            <p class="description">
+                Vous avez un projet en tête ? Une collaboration à proposer ? N'hésitez pas à me contacter, je serais ravi d'échanger avec vous !
+            </p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <a href="tridxynyc@gmail.com">Contact-Moi !</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> <span>Tridxy</span>. Tous droits réservés. Site développé par Tridxy.</p>
+        <p class="footer-tech">Propulsé par Tridxy AI • Actualisé en temps réel !</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
